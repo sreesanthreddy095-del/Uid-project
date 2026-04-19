@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VAULTED Society | Luxury Collection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="login-page">
+    <div class="login-box">
+        <h2>VAULTED Society</h2>
+        <input id="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div id="mainSite" style="display:none;">
+
+<header class="navbar">
+    <div class="logo">VAULTED Society</div>
+
+    <nav class="nav-links">
+        <a onclick="filterProducts('watch')">Watches</a>
+        <a onclick="filterProducts('sneaker')">Sneakers</a>
+        <a onclick="filterProducts('tshirt')">T-Shirts</a>
+    </nav>
+
+    <div class="nav-actions">
+        <input id="searchInput" placeholder="Search luxury items...">
+        <div class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="fashion.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+        <h1>Reserved for the remarkable</h1>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products"></section>
+
+<!-- CART -->
+<div id="cart" class="cart">
+    <h2>Your Cart <span onclick="toggleCart()">✖</span></h2>
+    <div id="cart-items"></div>
+    <h3>Total ₹ <span id="total-price">0</span></h3>
+</div>
+
+</div>
+
+<!-- PAYMENT -->
+<div id="paymentPage" class="payment-page" style="display:none;">
+    <div class="payment-box">
+        <h2>Secure Payment</h2>
+        <p id="paymentItem"></p>
+        <p>Total ₹ <span id="paymentAmount"></span></p>
+
+        <input id="upi" placeholder="Enter UPI ID">
+        <input id="payPass" type="password" placeholder="Password">
+
+        <button onclick="completePayment()">Buy</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
